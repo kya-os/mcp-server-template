@@ -1,0 +1,8 @@
+# Netlify deploy config for this Next.js MCP server.
+# The official Next.js runtime handles the App Router + API routes (incl. /api/mcp).
+[build]
+  command = "next build"
+  publish = ".next"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
